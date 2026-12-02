@@ -20,4 +20,4 @@ d.convergence_chart.png
 
 供使用者校對
 
-ps.ant.py&chart.py整合成aco_tsp_all_in_one.py，螞蟻演算法工作表為預設參數
+ps.ant.py&chart.py整合成aco_tsp_all_in_one.py，testdata.csv為預設參數
